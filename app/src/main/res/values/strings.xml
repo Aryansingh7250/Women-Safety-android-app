@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Women Safety Shield</string>
+    
+    <!-- Notifications -->
+    <string name="sos_notification_channel">SOS Alerts</string>
+    <string name="sos_notification_title">SOS Active</string>
+    <string name="sos_notification_message">Emergency alert sent to your contacts</string>
+    
+    <!-- Welcome Screen -->
+    <string name="welcome_title">Women Safety Shield</string>
+    <string name="welcome_subtitle">Your Safety, Our Priority 💖</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard_title">Safety Shield</string>
+    <string name="status_safe">You\'re Safe</string>
+    <string name="status_safe_desc">Ready to help when needed</string>
+    <string name="status_active">SOS ACTIVE</string>
+    <string name="status_active_desc">Emergency alert sent</string>
+    <string name="battery_level">Battery Level</string>
+    <string name="battery_charging">Charging</string>
+    <string name="battery_low">Low Battery!</string>
+    <string name="battery_health">Battery Health: %s</string>
+    
+    <!-- Guardians -->
+    <string name="guardians_title">My Guardians</string>
+    <string name="guardians_empty_title">No Guardians Added</string>
+    <string name="guardians_empty_desc">Add trusted people who will\nreceive your emergency alerts</string>
+    <string name="guardians_info">Your safety network - these guardians will receive SMS and WhatsApp alerts during emergencies</string>
+    <string name="add_guardian">Add Guardian</string>
+    <string name="delete_guardian">Remove Guardian</string>
+    <string name="primary_guardian">Primary Guardian</string>
+    <string name="make_primary">Make Primary</string>
+    <string name="remove_primary">Remove Primary</string>
+    <string name="add_manually">Add Manually</string>
+    <string name="add_from_contacts">Add from Contacts</string>
+    
+    <!-- Contacts (Legacy) -->
+    <string name="contacts_title">Trusted Contacts</string>
+    <string name="contacts_empty_title">No Trusted Contacts</string>
+    <string name="contacts_empty_desc">Add contacts who will receive\nyour emergency alerts</string>
+    <string name="contacts_info">These contacts will receive SMS and WhatsApp alerts during emergencies</string>
+    <string name="add_contact">Add Contact</string>
+    <string name="delete_contact">Delete Contact</string>
+    <string name="primary_contact">Primary Contact</string>
+    
+    <!-- History -->
+    <string name="history_title">SOS History</string>
+    <string name="history_empty_title">No SOS History</string>
+    <string name="history_empty_desc">Your emergency alerts will\nappear here</string>
+    <string name="view_on_map">View on Map</string>
+    <string name="audio_recorded">Audio recorded</string>
+    <string name="notified">Notified: %s</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="emergency_triggers">Emergency Triggers</string>
+    <string name="alert_settings">Alert Settings</string>
+    <string name="about">About</string>
+    <string name="power_button">Power Button</string>
+    <string name="power_button_desc">Triple press power button to trigger SOS</string>
+    <string name="volume_button">Volume Button</string>
+    <string name="volume_button_desc">Press volume up 5 times to trigger SOS</string>
+    <string name="countdown_duration">Countdown Duration</string>
+    <string name="countdown_desc">%d seconds</string>
+    <string name="custom_message">Custom SOS Message</string>
+    <string name="custom_message_desc">Use personalized emergency message</string>
+    <string name="edit_message">Edit Message</string>
+    <string name="auto_recording">Auto Recording</string>
+    <string name="auto_recording_desc">Automatically record audio during SOS</string>
+    <string name="app_version">App Version</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="privacy_policy_desc">View our privacy policy</string>
+    <string name="terms_of_service">Terms of Service</string>
+    <string name="terms_desc">View terms and conditions</string>
+    
+    <!-- Permissions -->
+    <string name="permissions_title">Permissions Required</string>
+    <string name="permissions_subtitle">We need these permissions to keep you safe</string>
+    <string name="permission_location">Location</string>
+    <string name="permission_location_desc">Share your location in emergencies</string>
+    <string name="permission_sms">SMS</string>
+    <string name="permission_sms_desc">Send emergency alerts via SMS</string>
+    <string name="permission_phone">Phone</string>
+    <string name="permission_phone_desc">Make emergency calls</string>
+    <string name="permission_microphone">Microphone</string>
+    <string name="permission_microphone_desc">Record audio during emergencies</string>
+    <string name="permission_camera">Camera</string>
+    <string name="permission_camera_desc">Capture photos/videos if needed</string>
+    <string name="permission_notifications">Notifications</string>
+    <string name="permission_notifications_desc">Show emergency alerts</string>
+    <string name="grant_permissions">Grant Permissions</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="skip_for_now">Skip for now</string>
+    
+    <!-- Dialogs -->
+    <string name="emergency_alert">Emergency Alert</string>
+    <string name="sending_sos_in">Sending SOS in</string>
+    <string name="seconds">seconds</string>
+    <string name="send_now">Send Now</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="add">Add</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="retry">Retry</string>
+    <string name="continue_text">Continue</string>
+    
+    <!-- Error Messages -->
+    <string name="error_title">Error</string>
+    <string name="error_no_contacts">Please add at least one trusted contact</string>
+    <string name="error_location">Unable to get location</string>
+    <string name="error_sms">Failed to send SMS</string>
+    <string name="error_permission">Permission denied</string>
+    
+    <!-- Success Messages -->
+    <string name="contact_added">Contact added successfully</string>
+    <string name="contact_deleted">Contact deleted</string>
+    <string name="sos_sent">SOS alert sent</string>
+    <string name="sos_cancelled">SOS cancelled</string>
+    
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="logout">Logout</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="create_account">Create Account</string>
+    <string name="login_to_account">Login to your account</string>
+    <string name="join_for_safety">Join us for your safety</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="password_strength_weak">Weak</string>
+    <string name="password_strength_medium">Medium</string>
+    <string name="password_strength_strong">Strong</string>
+    
+    <!-- Emergency Contacts -->
+    <string name="emergency_contacts">Emergency Contacts</string>
+    <string name="emergency_helplines">Emergency Helplines</string>
+    <string name="police_emergency">Police Emergency</string>
+    <string name="ambulance">Ambulance</string>
+    <string name="women_helpline">Women Helpline</string>
+    <string name="fire_brigade">Fire Brigade</string>
+    <string name="call_now">Call Now</string>
+    <string name="emergency_info">Tap the call button to directly dial emergency services. These numbers are toll-free.</string>
+    
+    <!-- Misc -->
+    <string name="loading">Loading…</string>
+    <string name="please_wait">Please wait…</string>
+</resources>
